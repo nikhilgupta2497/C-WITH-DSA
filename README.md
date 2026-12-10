@@ -5,6 +5,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0015-3sum](https://github.com/nikhilgupta2497/C-WITH-DSA/tree/master/0015-3sum) |
+| [0027-remove-element](https://github.com/nikhilgupta2497/C-WITH-DSA/tree/master/0027-remove-element) |
 | [0042-trapping-rain-water](https://github.com/nikhilgupta2497/C-WITH-DSA/tree/master/0042-trapping-rain-water) |
 | [0046-permutations](https://github.com/nikhilgupta2497/C-WITH-DSA/tree/master/0046-permutations) |
 | [0051-n-queens](https://github.com/nikhilgupta2497/C-WITH-DSA/tree/master/0051-n-queens) |
@@ -95,6 +96,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0015-3sum](https://github.com/nikhilgupta2497/C-WITH-DSA/tree/master/0015-3sum) |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/nikhilgupta2497/C-WITH-DSA/tree/master/0019-remove-nth-node-from-end-of-list) |
+| [0027-remove-element](https://github.com/nikhilgupta2497/C-WITH-DSA/tree/master/0027-remove-element) |
 | [0042-trapping-rain-water](https://github.com/nikhilgupta2497/C-WITH-DSA/tree/master/0042-trapping-rain-water) |
 | [0061-rotate-list](https://github.com/nikhilgupta2497/C-WITH-DSA/tree/master/0061-rotate-list) |
 | [0141-linked-list-cycle](https://github.com/nikhilgupta2497/C-WITH-DSA/tree/master/0141-linked-list-cycle) |
