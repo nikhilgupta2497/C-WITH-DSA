@@ -12,6 +12,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0053-maximum-subarray](https://github.com/nikhilgupta2497/C-WITH-DSA/tree/master/0053-maximum-subarray) |
 | [0054-spiral-matrix](https://github.com/nikhilgupta2497/C-WITH-DSA/tree/master/0054-spiral-matrix) |
 | [0074-search-a-2d-matrix](https://github.com/nikhilgupta2497/C-WITH-DSA/tree/master/0074-search-a-2d-matrix) |
+| [0075-sort-colors](https://github.com/nikhilgupta2497/C-WITH-DSA/tree/master/0075-sort-colors) |
 | [0078-subsets](https://github.com/nikhilgupta2497/C-WITH-DSA/tree/master/0078-subsets) |
 | [0084-largest-rectangle-in-histogram](https://github.com/nikhilgupta2497/C-WITH-DSA/tree/master/0084-largest-rectangle-in-histogram) |
 | [0090-subsets-ii](https://github.com/nikhilgupta2497/C-WITH-DSA/tree/master/0090-subsets-ii) |
@@ -106,6 +107,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0027-remove-element](https://github.com/nikhilgupta2497/C-WITH-DSA/tree/master/0027-remove-element) |
 | [0042-trapping-rain-water](https://github.com/nikhilgupta2497/C-WITH-DSA/tree/master/0042-trapping-rain-water) |
 | [0061-rotate-list](https://github.com/nikhilgupta2497/C-WITH-DSA/tree/master/0061-rotate-list) |
+| [0075-sort-colors](https://github.com/nikhilgupta2497/C-WITH-DSA/tree/master/0075-sort-colors) |
 | [0141-linked-list-cycle](https://github.com/nikhilgupta2497/C-WITH-DSA/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/nikhilgupta2497/C-WITH-DSA/tree/master/0142-linked-list-cycle-ii) |
 | [0160-intersection-of-two-linked-lists](https://github.com/nikhilgupta2497/C-WITH-DSA/tree/master/0160-intersection-of-two-linked-lists) |
@@ -132,6 +134,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0015-3sum](https://github.com/nikhilgupta2497/C-WITH-DSA/tree/master/0015-3sum) |
+| [0075-sort-colors](https://github.com/nikhilgupta2497/C-WITH-DSA/tree/master/0075-sort-colors) |
 | [0169-majority-element](https://github.com/nikhilgupta2497/C-WITH-DSA/tree/master/0169-majority-element) |
 ## Prefix Sum
 |  |
@@ -345,4 +348,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/nikhilgupta2497/C-WITH-DSA/tree/master/0169-majority-element) |
+## Quicksort
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/nikhilgupta2497/C-WITH-DSA/tree/master/0075-sort-colors) |
+## Bubble Sort
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/nikhilgupta2497/C-WITH-DSA/tree/master/0075-sort-colors) |
 <!---LeetCode Topics End-->
